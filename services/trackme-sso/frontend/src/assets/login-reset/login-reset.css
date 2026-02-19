@@ -1,0 +1,210 @@
+.login-reset-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f5f5f5;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.login-reset-box {
+    text-align: center;
+    background: #8338EB;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    color: white;
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-reset-title {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.login-reset-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+.login-reset-input {
+    width: 95%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+}
+
+.login-reset-button {
+    width: 100%;
+    background: white;
+    color: #8338EB;
+    font-size: 18px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.login-reset-button:hover {
+    background: #e6d7fb;
+}
+
+.login-reset-button:disabled {
+    background-color: #cccccc;
+    color: #666666;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.login-reset-button:disabled:hover {
+    background-color: #cccccc;
+}
+
+.login-reset-links {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.login-reset-link {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.login-reset-link:hover {
+    text-decoration: underline;
+}
+
+.error-message {
+    color: #ffcccc;
+    background-color: rgba(255, 0, 0, 0.2);
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.success-message {
+    color: #4caf50;
+    background-color: #e8f5e8;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.password-requirements {
+    text-align: left;
+    font-size: 12px;
+    color: #ffcccc;
+    margin-top: -10px;
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
+
+.password-requirements p {
+    margin: 3px 0;
+}
+
+.back-button {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: underline;
+    padding: 5px 10px;
+}
+
+.back-button:hover {
+    color: #e6d7fb;
+}
+
+/* Мобильная адаптация */
+@media (max-width: 480px) {
+    .login-reset-container {
+        background: white;
+    }
+
+    .login-reset-box {
+        background: white;
+        box-shadow: none;
+        padding: 30px 20px;
+    }
+
+    .login-reset-title {
+        color: #44069A;
+        font-weight: 400;
+        margin-bottom: 23px;
+        font-size: 32px;
+    }
+
+    .login-reset-input {
+        border-radius: 50px;
+        box-sizing: border-box;
+        height: 40px;
+        font-size: 14px;
+        background-color: #E6D7FB;
+        color: #44069A;
+        width: 100%;
+    }
+
+    .login-reset-input::placeholder {
+        color: #44069A;
+    }
+
+    .login-reset-button {
+        background-color: #44069A;
+        color: white;
+        font-size: 13px;
+        font-weight: 700;
+        border-radius: 60px;
+        padding: 10px 20px;
+        width: 70%;
+    }
+
+    .login-reset-button:disabled {
+        background-color: #cccccc;
+        color: #666666;
+    }
+
+    .login-reset-links {
+        flex-direction: column;
+        gap: 13px;
+    }
+
+    .login-reset-link {
+        color: #44069A;
+    }
+
+    .back-button {
+        color: #44069A;
+    }
+
+    .back-button:hover {
+        color: #8338EB;
+    }
+
+    .error-message {
+        color: #d32f2f;
+        background-color: #ffebee;
+    }
+
+    .password-requirements {
+        color: #d32f2f;
+    }
+}

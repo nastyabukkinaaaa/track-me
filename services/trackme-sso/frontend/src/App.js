@@ -5,6 +5,7 @@ import Register from "./assets/registration/Register";
 import RegistrationSuccess from "./assets/registration-success/RegistrationSuccess";
 import ConfirmRegistration from "./assets/registration-confirm/ConfirmRegistration";
 import LoginRecovery from "./assets/login-recovery/login-recovery";
+import LoginReset from './assets/login-reset/login-reset';
 
 const basePath = process.env.REACT_APP_BASE_PATH || "";
 
@@ -20,6 +21,8 @@ function App() {
                        element={<ConfirmRegistration/>}/>
                 <Route path={`${basePath}/client/recovery`}
                        element={<LoginRecovery/>}/>
+                <Route path={`${basePath}/client/reset`}
+                       element={<LoginReset/>}/>
             </Routes>
         </Router>
     );
